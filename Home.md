@@ -19,7 +19,7 @@ mysql
    - (on mac)mysql -u"user_id" -p"user_password"
 
  - to Interoperate MySql - Chatting app
-   - first, create new file which path is "__YOUR_APP_INSTALL_PATH__/DB/db_info.json"
+   - first, create new file which path is "__CHATTING_APP_INSTALLED_PATH__/DB/db_info.json"
    - second, in the above file write code like this<br> 
       {<br>
        &nbsp;&nbsp;&nbsp;"host" : "localhost",<br>
