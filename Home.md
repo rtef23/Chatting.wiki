@@ -18,7 +18,7 @@ mysql
  - connect mysql<br>
    - (on mac)mysql -u"user_id" -p"user_password"
 
- - to Interoperate MySql - Chtting app
+ - to Interoperate MySql - Chatting app
    - first, create new file which path is "DB/db_info.json"
    - second, in the above file write code like this<br> 
       {<br>
