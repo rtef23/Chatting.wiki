@@ -28,3 +28,4 @@ mysql
        &nbsp;&nbsp;&nbsp;"port" : 3306,<br>
        &nbsp;&nbsp;&nbsp;"database" : "__YOUR_DB_NAME__"<br>
        }
+   - third, execute "DB_structure.txt" queries on mysql
